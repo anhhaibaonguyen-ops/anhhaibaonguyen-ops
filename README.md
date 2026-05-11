@@ -33,4 +33,4 @@ We are a collaborative trio of researchers from **UTH**, bringing together a sha
 * **Nguyen Chau Thien Bao**: Handles the visualization layer, turning complex logistics data into intuitive, interactive maps using `leaflet` and `ggplot2`.
 * **Nguyen Hoang Bao**: Manages the testing phase, identifying edge cases in research scripts and maintaining data integrity using `janitor` and `dplyr`.
 ---
-📫 **Contact for Collaboration:** @anhhaibaonguyen@gmail.com
+📫 **Contact for Collaboration:** anhhaibaonguyen@gmail.com
